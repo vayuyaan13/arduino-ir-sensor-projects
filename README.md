@@ -192,6 +192,10 @@ Try combining an IR sensor with:
 - A buzzer for proximity alerts
 - A data logger for event counting
 
+## More IR sensor reading
+
+For a comparison of infrared and ultrasonic obstacle-detection methods, see the [IR vs ultrasonic sensor guide on Wix](https://infovayuyaan.wixsite.com/vayuyaan/post/ir-sensor-vs-ultrasonic-sensor).
+
 ## Safety and Testing
 
 Use the correct supply voltage for your sensor and Arduino board. Disconnect power before changing wiring and avoid short circuits.

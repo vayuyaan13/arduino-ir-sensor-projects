@@ -201,3 +201,7 @@ This repository is intended as a practical learning resource. Sensor modules dif
 ## License
 
 This project is released under the MIT License. See [LICENSE](LICENSE) for details.
+
+## Further reading
+
+For sensor pinout, wiring, output behaviour, and practical use cases, see the [IR sensor module guide](https://vayuyaan.com/blog/ir-sensor-module-infrared-sensor-complete-guide/).
